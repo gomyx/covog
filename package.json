@@ -1,0 +1,5 @@
+{
+  "name": "covog",
+  "version": "0.1.0",
+  "description": "covog - fqdn dot for DNS records, in TypeScript"
+}
