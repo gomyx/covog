@@ -29,7 +29,7 @@ import { run } from "./index";
 process.exitCode = run(["--write", "sample.dns"]);
 ```
 
-Exit codes: 0 clean, 1 findings, 2 unreadable input.
+Exit codes: 0 clean, 1 findings, 4 unreadable input.
 
 ## What it catches
 
