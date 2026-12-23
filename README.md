@@ -91,3 +91,10 @@ Findings go to stdout, diagnostics to stderr. Flags only, no config file. Output
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/nizoz.md
+- https://raw.githubusercontent.com/fehoz/ceqap/main/docs/bepuk.md
+- https://raw.githubusercontent.com/fehoz/cojoz/main/docs/nisoz.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/romum.md
